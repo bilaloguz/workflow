@@ -1,0 +1,23 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular background -->
+  <circle cx="60" cy="60" r="58" fill="#2a2f42" stroke="#4a90e2" stroke-width="2"/>
+  
+  <!-- Inner circle for content -->
+  <circle cx="60" cy="60" r="50" fill="#1a1d2e"/>
+  
+  <!-- Pamir Mountains silhouette -->
+  <path d="M25 80 L35 65 L45 70 L55 60 L65 65 L75 55 L85 70 L95 65 L95 80 Z" fill="#4a90e2"/>
+  
+  <!-- Snow peaks -->
+  <path d="M35 65 L40 58 L45 70 Z" fill="white"/>
+  <path d="M55 60 L60 53 L65 65 Z" fill="white"/>
+  <path d="M75 55 L80 48 L85 70 Z" fill="white"/>
+  
+  <!-- PAMIR text in circle -->
+  <text x="60" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4a90e2">PAMIR</text>
+  
+  <!-- Decorative elements -->
+  <circle cx="60" cy="25" r="3" fill="#4a90e2" opacity="0.8"/>
+  <circle cx="45" cy="30" r="2" fill="#4a90e2" opacity="0.6"/>
+  <circle cx="75" cy="30" r="2" fill="#4a90e2" opacity="0.6"/>
+</svg>

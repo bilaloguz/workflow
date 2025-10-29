@@ -1,0 +1,52 @@
+# Node / Frontend
+client/node_modules/
+client/dist/
+client/.vite/
+client/.cache/
+client/.eslintcache
+client/.parcel-cache/
+client/*.log
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+client/pnpm-lock.yaml
+
+# Python / Backend
+server/__pycache__/
+server/**/*.pyc
+server/.pytest_cache/
+server/.mypy_cache/
+server/.coverage
+server/.venv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Env / Secrets
+.env
+*.env
+server/.env
+client/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Databases / Media / Temp
+app.db
+*.sqlite
+*.sqlite3
+/media/
+/tmp/
+
+# Build outputs
+build/
+dist/
+
+# Coverage
+coverage/
